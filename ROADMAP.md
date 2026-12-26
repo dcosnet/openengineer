@@ -19,7 +19,7 @@ Refinement is compression, not expansion. Every refinement should either elimina
 Refinement is complete when:
 
 1. Every top-level directory has exactly one responsibility.
-2. Every canonical term has one definition (in OE-0002).
+2. Every defined term has one definition (in OE-0002).
 3. Every definition survives the Enduring Concept test (Law 5).
 4. Every example passes the Self-Fading Example principle.
 5. Every implementation derives from a specification rather than inventing one.

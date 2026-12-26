@@ -1,7 +1,7 @@
 # OE-0011: Amendment
 
 **Status:** Draft
-**Version:** 0.3.0-draft
+**Version:** 0.3.1-draft
 **Depends on:** OE-0010 (Inheritance)
 **Phase:** The Bedrock Phase
 
@@ -23,7 +23,7 @@ Nothing later in the chain may redefine an earlier layer. Only extend it.
 
 ## The Change Workflow
 
-The canonical workflow for all changes:
+The required workflow for all changes:
 
 Observe -> Draft -> Review -> Accept -> Freeze (RC) -> Reference
 

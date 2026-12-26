@@ -2,7 +2,7 @@
 
 **Status:** Draft
 **Phase:** The Bedrock Phase
-**Version:** 0.3.0-draft
+**Version:** 0.3.1-draft
 
 ## Purpose
 
@@ -44,7 +44,7 @@ Amendment of governance content (Laws, Editorial Principles, Status Lifecycle) r
 | **Draft** | Under active development. Content may change without formal process. |
 | **Proposed** | Submitted for review. Content is stable pending review outcome. |
 | **RC** (Release Candidate) | Reviewed and accepted. Frozen unless a subsequent RFC explicitly supcedes it. |
-| **Accepted** | Part of the canonical standard. Changes require RFC. |
+| **Accepted** | Part of the accepted standard. Changes require RFC. |
 | **Deprecated** | Superseded by a later document. Retained for historical traceability. |
 
 Advancement from Draft to Proposed requires completion of the editorial gate defined in `reference/editorial-principles.md`. Advancement from Proposed to RC requires successful independent review. Advancement from RC to Accepted requires no outstanding objections.
